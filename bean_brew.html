@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bean & Brew ☕</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="logo.svg" alt="Bean & Brew logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            <li class="nav-item ms-3">
+              <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+                Login/Sign Up
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+
+<!-- OFFCANVAS MENU -->
+  <div class="offcanvas offcanvas-start text-light" data-bs-scroll="true" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel" style="background-color: rgba(36, 21, 5, 0.95);">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasMenuLabel">Login/Sign Up</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+  <div class="offcanvas-body">
+    <p>Login to instantly get history of orders and a streamlines cafe orders.</p>
+
+    <!-- NAV TABS -->
+    <ul class="nav nav-tabs mt-4" id="loginTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active text-light" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab" aria-controls="login" aria-selected="true" style="background-color: transparent; border: none;">Login</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link text-light" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signup" type="button" role="tab" aria-controls="signup" aria-selected="false" style="background-color: transparent; border: none;">Sign Up</button>
+      </li>
+    </ul>
+
+    <!-- TAB CONTENT -->
+    <div class="tab-content mt-3" id="loginTabContent">
+      <!-- LOGIN FORM -->
+      <div class="tab-pane fade show active" id="login" role="tabpanel" aria-labelledby="login-tab">
+        <form>
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="loginEmail" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="loginPassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="loginPassword" placeholder="Enter password" required>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Login</button>
+        </form>
+      </div>
+
+      <!-- SIGNUP FORM -->
+      <div class="tab-pane fade" id="signup" role="tabpanel" aria-labelledby="signup-tab">
+        <form>
+          <div class="mb-3">
+            <label for="signupName" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="signupName" placeholder="John Doe" required>
+          </div>
+          <div class="mb-3">
+            <label for="signupEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="signupEmail" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="signupPassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="signupPassword" placeholder="Create a password" required>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="row text-center pb-3" style="margin: auto;">
+    <h5>'Rate my Cake' Let us know how we did!</h5>
+  </div>
+  <div class="row text-center pb-3" style="margin: auto;">
+    <div class="col-4">
+      <img src="facebook.png" alt="Facebook" style="width: 40px; height: auto;">
+    </div>
+    <div class="col-4">
+      <img src="instagram.png" alt="Instagram" style="width: 40px; height: auto;">
+    </div>
+    <div class="col-4">
+      <img src="twitter.png" alt="Twitter" style="width: 40px; height: auto;">
+    </div>
+  </div>
+</div>
+
+
+    <!-- CAROUSEL -->
+    <div id="piccies" class="carousel slide position-relative" data-bs-ride="carousel">
+      <!-- Centered Text Overlay -->
+      <div class="carousel-text-overlay position-absolute top-50 start-50 translate-middle text-center text-light">
+        <h1 class="fw-bold display-4">Welcome to Bean & Brew</h1>
+        <p class="lead">Our café serves coffee straight from bean to cup — and cakes that’ll make your mouth water!</p>
+        <a href="menu.html" class="btn btn-primary">Order Now</a>
+      </div>
+
+      <!-- Carousel Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#piccies" data-bs-slide-to="0" class="active" aria-current="true"></button>
+        <button type="button" data-bs-target="#piccies" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#piccies" data-bs-slide-to="2"></button>
+      </div>
+
+      <!-- Carousel Images -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://static01.nyt.com/images/2013/01/02/dining/02COFFEE_SPAN/02COFFEE_SPAN-superJumbo-v2.jpg" class="d-block w-100" alt="Coffee beans">
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.labroots.com/content_article_profile_image_437ed7dacf12f0fe7bfdeb7007fae4dea8c06ec7_257.jpg" class="d-block w-100" alt="Coffee cup">
+        </div>
+        <div class="carousel-item">
+          <img src="https://img.freepik.com/free-photo/low-angle-smiley-friends-drinking-coffee_23-2148395436.jpg?semt=ais_hybrid&w=740&q=80" class="d-block w-100" alt="People with coffee">
+        </div>
+      </div>
+    </div>
+
+
+    <!-- CARDS SECTION -->
+    <div class="container mt-5">
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-3">
+          <div class="card" style="width: 18rem; height: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Book a class</h5>
+              <p class="card-text">Wanna learn to bake? click the button below to start baking classes</p>
+              <a href="#" class="btn btn-primary">Classes</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card" style="width: 18rem;height: 18rem">
+            <div class="card-body">
+              <h5 class="card-title">Book a Table</h5>
+              <p class="card-text">Click the button below to book a table at one of our various locations</p>
+              <a href="Booking.html" class="btn btn-primary">Book a Table</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card" style="width: 18rem;height: 18rem">
+            <div class="card-body">
+              <h5 class="card-title">Customise a Hamper</h5>
+              <p class="card-text">That perfect gift for a special someone customise your own baked good hamper.</p>
+              <a href="#" class="btn btn-primary">Customise</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+
+
+</html>
